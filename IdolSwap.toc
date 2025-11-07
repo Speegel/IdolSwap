@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: IdolSwap
+## Notes: Swaps to correct idol before casting Druid spells
+## Author: Speegel
+IdolSwap.lua
